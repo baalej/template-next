@@ -39,11 +39,11 @@
     "pg": "8.23.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sharp": "0.34.2",
-    "tar-stream": "^3.2.2"
+    "sharp": "0.35.5",
+    "tar-stream": "^3.3.0"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.0",
+    "@playwright/test": "1.65.1",
     "@testing-library/react": "16.3.3",
     "@types/node": "22.19.9",
     "@types/pg": "^8.23.1",
@@ -54,7 +54,7 @@
     "eslint": "^9.16.0",
     "eslint-config-next": "16.4.6",
     "jsdom": "28.0.0",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.1",
     "tsx": "4.23.15",
     "typescript": "5.7.3",
     "vite-tsconfig-paths": "6.1.1",
